@@ -11,11 +11,13 @@ Recall Garden 是 Windows x64 桌面上的离线像素知识岛。把网页寄�
 
 Recall Garden is an offline Windows desktop widget for scheduled reading, spaced repetition, and active recall. An interactive pixel-art island connects the reading queue, knowledge cards, and review history in one local workspace.
 
-Windows x64 候选版 `1.0.0-rc.1` 已发布为 **Pre-release**。仓库为 Private 时，获授权的 GitHub 账号可访问下载页。 [下载 Windows x64 候选版](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)
+Windows x64 候选版 `1.0.0-rc.1` 已发布为 **Pre-release**。 [下载 Windows x64 候选版](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)
 
-| 白天小岛 | 夜晚小岛 |
-| --- | --- |
-| ![Recall Garden 白天桌面小岛](portfolio/screenshots/01-island-day.png) | ![Recall Garden 夜晚桌面小岛](portfolio/screenshots/02-island-night.png) |
+## 产品演示 / Product Demo
+
+![Recall Garden 钓鱼复习演示](portfolio/demo/Recall-Garden-Preview.gif)
+
+[下载完整视频（MP4，59 秒）](https://github.com/Domuna/Recall-Garden/raw/refs/heads/main/portfolio/demo/Recall-Garden-Demo.mp4) · [封面、截图与制作记录](portfolio/README.md)
 
 ## 在小岛上学习
 
@@ -27,10 +29,6 @@ Windows x64 候选版 `1.0.0-rc.1` 已发布为 **Pre-release**。仓库为 Priv
 | 图书馆与知识足迹 | 搜索阅读、卡片与复习记录，查看最近七天的复习次数和自评统计。 |
 
 点击建筑或顶部导航打开面板。面板默认吸附在小岛旁，拖动标题可以独立摆放，拖动边缘可以缩放。位置与尺寸会跨重启保存。桌面小岛的透明区域支持鼠标穿透，托盘支持隐藏、恢复和退出。 [作品集、实际界面与使用演示](portfolio/README.md)
-
-| 知识钓鱼池 | 知识足迹 |
-| --- | --- |
-| ![像素钓鱼池](portfolio/screenshots/09-pond-day.png) | ![复习统计与七日趋势](portfolio/screenshots/13-footprints.png) |
 
 ## Windows 用户安装
 

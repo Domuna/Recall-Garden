@@ -4,6 +4,12 @@ Recall Garden 是驻留在 Windows 桌面上的离线像素知识岛，面向常
 
 Recall Garden is an offline Windows desktop widget for people who save more reading than they return to. Its pixel-art island links scheduled reading, spaced repetition, and active recall. A local SQLite database keeps reading history, cards, and review sessions consistent across its views.
 
+## 产品演示 / Product Demo
+
+59 秒实录串起桌面小岛、阅读归档、知识卡片与钓鱼复习，并展示图书馆和独立面板。演示使用隔离的示例资料。
+
+[完整视频（MP4）](https://github.com/Domuna/Recall-Garden/raw/refs/heads/main/portfolio/demo/Recall-Garden-Demo.mp4) · [钓鱼复习 GIF](demo/Recall-Garden-Preview.gif) · [正式封面](demo/Recall-Garden-Cover.png) · [视频制作记录](demo/VIDEO_PRODUCTION.md)
+
 ## 产品与交互
 
 | 功能 | 使用过程 | 设计选择 |
@@ -59,4 +65,4 @@ flowchart LR
 | 05 | 统一档案与统计，交付设置、备份校验、恢复事务和通知配置。 |
 | 06 | 加入可移动面板、品牌图标与引导，完成候选分发方式、回归和性能对比。 |
 
-[测试证据](../docs/FINAL_TEST_REPORT.md) · [性能实测与边界](../docs/PERFORMANCE.md) · [演示录制与简历草稿](DEMO_AND_RESUME.md)
+[测试证据](../docs/FINAL_TEST_REPORT.md) · [性能实测与边界](../docs/PERFORMANCE.md) · [产品演示与简历草稿](DEMO_AND_RESUME.md)
