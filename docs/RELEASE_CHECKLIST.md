@@ -1,6 +1,6 @@
 # Recall Garden 1.0.0-rc.1 验收清单
 
-候选版面向 Windows x64，准备为 `Domuna/Recall-Garden` 的 `v1.0.0-rc.1` Pre-release。安装程序和程序文件未签名，Windows SmartScreen 可能显示提示。项目自有内容采用 MIT。 [发布流程](GITHUB_RELEASE.md) · [许可](../ASSET_LICENSES.md)
+Windows x64 候选版已在 Private 仓库 `Domuna/Recall-Garden` 发布，标签为 `v1.0.0-rc.1`，类型为 Pre-release。安装程序和程序文件未签名，Windows SmartScreen 可能显示提示。项目自有内容采用 MIT。 [发布流程](GITHUB_RELEASE.md) · [许可](../ASSET_LICENSES.md)
 
 ## 用户验收已通过
 

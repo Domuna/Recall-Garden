@@ -1,6 +1,6 @@
 # 手动发布 Recall Garden 到 GitHub
 
-所有者为 `Domuna`，仓库为 `Recall-Garden`。先设为 **Private**，由所有者检查后再转为 **Public**。许可证为 [MIT](../LICENSE)，本次使用 `v1.0.0-rc.1` 标签和 **Pre-release**。以下步骤由用户手动执行。 [发布验收清单](RELEASE_CHECKLIST.md)
+`Domuna/Recall-Garden` 目前为 **Private**，`v1.0.0-rc.1` 已发布为 **Pre-release**。许可证为 [MIT](../LICENSE)。前两节保留首次导入与预发布的操作说明，仓库可见性由所有者确认。 [已发布候选版](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1) · [发布验收清单](RELEASE_CHECKLIST.md)
 
 ## 1. 导入独立源码目录
 
@@ -38,7 +38,7 @@
 
 ## 3. 从 Private 转为 Public
 
-复核公开源码、提交身份及 Release 附件后，由用户在仓库设置的 **Danger Zone → Change repository visibility** 改成 **Public**。随后用未登录窗口检查 [计划下载页](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)。这个链接在仓库与对应 Release 发布后才对有访问权的人生效。正式 `1.0.0` 另行授权。 [仓库可见性说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
+当前下载页已对拥有仓库访问权限的 GitHub 账号开放。所有者确认公开后，可在仓库设置的 **Danger Zone → Change repository visibility** 改成 **Public**，再用未登录窗口复查下载。正式 `1.0.0` 另行授权。 [候选版下载页](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1) [仓库可见性说明](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/managing-repository-settings/setting-repository-visibility)
 
 ## 本地打包复验
 

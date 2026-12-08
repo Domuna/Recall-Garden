@@ -1,6 +1,6 @@
 # Recall Garden 1.0.0-rc.1
 
-Windows x64 发布候选版，计划 Git 标签为 `v1.0.0-rc.1`，Release 类型为 Pre-release。Phase 00–06 核心功能人工验收通过。原候选安装版七项与隔离备份恢复八项均通过。77 项单元测试通过。 [测试报告](FINAL_TEST_REPORT.md)
+Windows x64 候选版已于 2026 年 12 月 8 日发布为 GitHub Pre-release，Git 标签为 `v1.0.0-rc.1`。仓库当前为 Private，持有访问权限的账号可下载。Phase 00–06 核心功能人工验收通过。原候选安装版七项与隔离备份恢复八项均通过。77 项单元测试通过。 [测试报告](FINAL_TEST_REPORT.md)
 
 - 离线像素知识岛提供明日快递、知识回旋镖、知识钓鱼池、图书馆和知识足迹。
 - 独立面板支持自由拖动、宽高调整和重启恢复。托盘支持隐藏、恢复及退出。
@@ -21,4 +21,10 @@ Windows 10、全新 Windows 环境、双屏及动态分辨率、候选版真实�
 | `Recall-Garden-1.0.0-rc.1-win-x64-setup.exe` | `47b06479c63b100442b48147418da323d7c4cd7267402a9d004dc8dc828c79f7` |
 | `Recall-Garden-1.0.0-rc.1-win-x64-portable.zip` | `ab78159727542ad3efa215429d0609fa7dbd996e448e7384b955eee5bf331d4a` |
 
-同时使用新包同目录的 `SHA256SUMS.txt`。 [手动发布指南](GITHUB_RELEASE.md)
+三个附件均已从已发布的 Pre-release 下载验证，SHA-256 与本地分发件一致。 [Release 下载页](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1) · [SHA256SUMS.txt](https://github.com/Domuna/Recall-Garden/releases/download/v1.0.0-rc.1/SHA256SUMS.txt)
+
+## 分发追溯
+
+- GitHub 标签 `v1.0.0-rc.1` 指向已发布的源码提交 `1910e098de6b8632d67f58274e680ceaf4e4fa98`。 [GitHub 源码提交](https://github.com/Domuna/Recall-Garden/commit/1910e098de6b8632d67f58274e680ceaf4e4fa98)
+- 对应的本地源码快照为 `86870e360e64c362bad81a9d6ff7bd494ab120d8`，附件构建输入为 `f5831bc7b73b7ade6d68e90e9fd7acaec91fa055`。两个本地提交之间仅更新了文档。
+- 标签对应的源码快照有 181 个文件。按相对路径排序的 UTF-8 TSV 清单记录每个文件的 SHA-256、字节数和斜杠分隔路径，清单 SHA-256 为 `30a3ad9de36b64df910e3c172d360c8b9395c18b8b8620e4cd9ba11b5cf0ab7e`。

@@ -11,7 +11,7 @@ Recall Garden 是 Windows x64 桌面上的离线像素知识岛。把网页寄�
 
 Recall Garden is an offline Windows desktop widget for scheduled reading, spaced repetition, and active recall. An interactive pixel-art island connects the reading queue, knowledge cards, and review history in one local workspace.
 
-**[下载 Windows x64 候选版](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)**。入口将在用户发布 Pre-release 后生效。仓库为 Private 时仅授权用户可访问。
+Windows x64 候选版 `1.0.0-rc.1` 已发布为 **Pre-release**。仓库为 Private 时，获授权的 GitHub 账号可访问下载页。 [下载 Windows x64 候选版](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)
 
 | 白天小岛 | 夜晚小岛 |
 | --- | --- |
@@ -34,7 +34,7 @@ Recall Garden is an offline Windows desktop widget for scheduled reading, spaced
 
 ## Windows 用户安装
 
-- 从 Release 附件下载 `Recall-Garden-1.0.0-rc.1-win-x64-setup.exe`，运行安装程序后从 Windows 开始菜单启动。使用便携版时，完整解压 `Recall-Garden-1.0.0-rc.1-win-x64-portable.zip` 后双击 `Recall Garden.exe`。 [Release 下载页](https://github.com/Domuna/Recall-Garden/releases/tag/v1.0.0-rc.1)
+- 运行安装程序后从 Windows 开始菜单启动。使用便携版时，先完整解压再双击 `Recall Garden.exe`。 [安装程序](https://github.com/Domuna/Recall-Garden/releases/download/v1.0.0-rc.1/Recall-Garden-1.0.0-rc.1-win-x64-setup.exe) · [便携 ZIP](https://github.com/Domuna/Recall-Garden/releases/download/v1.0.0-rc.1/Recall-Garden-1.0.0-rc.1-win-x64-portable.zip) · [SHA256SUMS.txt](https://github.com/Domuna/Recall-Garden/releases/download/v1.0.0-rc.1/SHA256SUMS.txt)
 - 安装版和便携版自带运行时。切换版本前从托盘退出已有实例。升级沿用 Windows 用户的资料目录，卸载保留个人资料。候选包未签名，Windows 可能显示 SmartScreen 提示。 [产物校验与验收清单](docs/RELEASE_CHECKLIST.md)
 
 ## 开发者构建
