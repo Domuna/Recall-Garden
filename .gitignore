@@ -1,0 +1,65 @@
+# Dependencies, build output, and build caches
+node_modules/
+/dist/
+/out/
+/coverage/
+/.npm-cache/
+/.electron-cache/
+*.tsbuildinfo
+*.exe
+*.msi
+*.msix
+*.appx
+*.asar
+*.zip
+*.7z
+*.tgz
+*.tar
+*.tar.gz
+*.bundle
+
+# Local app profiles, data, and exports
+/qa-*/
+/.recall-garden*/
+/private-backups/
+/backups/
+/recovery/
+window-state.json
+*[Bb]ackup*.json
+Recall Garden *.json
+*.sqlite*
+*.sqlite3*
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.log
+*.pid
+*.tmp
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+*.local.json
+*.local.yml
+*.local.yaml
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+.aws/
+
+# Editors and OS metadata
+.vscode/
+.idea/
+.vs/
+.codex/
+.agents/
+.DS_Store
+Thumbs.db
+Desktop.ini

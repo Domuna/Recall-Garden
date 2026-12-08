@@ -1,0 +1,52 @@
+.knowledge { padding-top: 10px; overflow-wrap: anywhere; }
+.knowledge :is(button, input, select, textarea) {
+  min-height: 30px; border: 1px solid #aaa58a; border-radius: 2px; background: #fffaf0; padding: 5px 8px;
+}
+.knowledge button:hover { background: #ede8d4; }
+.knowledge button:disabled { cursor: default; opacity: .55; }
+.knowledge :is(input, select, textarea):focus-visible { outline: 2px solid #765027; outline-offset: 1px; }
+.knowledge button.knowledge-primary { color: #fffaf0; background: #546c45; border-color: #546c45; font-weight: 700; }
+.knowledge button.knowledge-primary:hover { background: #455c38; }
+.knowledge-new::before {
+  content: ''; width: 15px; height: 12px; display: inline-block; vertical-align: -2px; margin-right: 5px;
+  background: center / contain no-repeat url('./assets/effects/boomerang-day.png'); image-rendering: pixelated;
+}
+.knowledge-counts { display: flex; gap: 14px; padding: 8px 0; margin: 0 0 10px; border-block: 1px solid #b9b598; }
+.knowledge-counts div { display: flex; align-items: baseline; gap: 5px; }
+.knowledge-counts dt, .knowledge-hint, .knowledge-kicker, .knowledge small { font-size: 12px; color: #555f4e; }
+.knowledge-counts dd { margin: 0; font-size: 16px; font-weight: 750; font-variant-numeric: tabular-nums; }
+.knowledge-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 8px 0 0; }
+.knowledge-toolbar { margin-top: 0; }
+.knowledge-hint, .knowledge-kicker { margin: 5px 0; }
+.knowledge-tabs { display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 8px; border-bottom: 2px solid #aca889; }
+.knowledge-tabs button { border: 0; border-radius: 0; background: transparent; padding-inline: 2px; }
+.knowledge-tabs button[aria-pressed='true'] { background: #e2e6cf; box-shadow: inset 0 -2px #637752; font-weight: 700; }
+.knowledge-search { display: grid; gap: 3px; margin-top: 12px; }
+.knowledge-list { list-style: none; padding: 0; margin: 0; }
+.knowledge-list li { padding: 9px 1px; border-bottom: 1px solid #b8ad8d; }
+.knowledge-list h2 { margin: 0; font-size: 16px; }
+.knowledge button.knowledge-question { text-align: left; min-height: 0; border: 0; background: none; padding: 1px 0; font-weight: 700; }
+.knowledge-question:hover { text-decoration: underline; }
+.knowledge-empty { color: #555f4e; }
+.knowledge-editor fieldset { display: grid; gap: 7px; border: 1px solid #b8ad8d; margin: 0; min-width: 0; padding: 8px; }
+.knowledge-editor legend { padding-inline: 4px; font-weight: 700; }
+.knowledge-editor label { display: block; }
+.knowledge-editor :is(input, select, textarea) { display: block; width: 100%; margin-top: 3px; }
+.knowledge textarea { font: inherit; color: inherit; resize: vertical; }
+.knowledge :is(input, textarea), .knowledge-text, .knowledge-source span { user-select: text; }
+.knowledge-extra { border-block-start: 1px solid #b8ad8d; padding-top: 7px; }
+.knowledge-extra label { margin: 6px 0; }
+.knowledge-notice { margin: 7px 0; padding: 6px 8px; border-left: 2px solid #a18758; background: #eee7d1; }
+.knowledge-notice p { margin: 0 0 5px; }
+.knowledge-notice button { margin-right: 5px; margin-top: 2px; }
+.knowledge-notice.is-error { color: #874533; }
+.knowledge-source { display: grid; gap: 4px; justify-items: start; padding: 6px 8px; background: #e9e7d3; }
+.knowledge-source span { font-size: 12px; }
+.knowledge-detail, .knowledge-review { border-top: 1px solid #b8ad8d; }
+.knowledge :is(.knowledge-detail, .knowledge-review) h2 { font-size: 20px; margin: 10px 0 7px; }
+.knowledge :is(.knowledge-detail, .knowledge-review) h3 { font-size: 14px; margin: 12px 0 3px; }
+.knowledge-text { white-space: pre-wrap; margin: 4px 0 12px; }
+.shortcut-options { font-size: 12px; color: #555f4e; }
+.shortcut-options summary { cursor: pointer; padding: 4px 0; }
+.shortcut-options button { margin: 3px 4px 0 0; }
+.shortcut-options button[aria-pressed='true'] { background: #e2e6cf; }

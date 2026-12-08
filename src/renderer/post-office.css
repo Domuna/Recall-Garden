@@ -1,0 +1,41 @@
+.post-office { padding-top: 12px; overflow-wrap: anywhere; }
+.post-office button, .post-office input, .post-office select, .post-office textarea {
+  border: 1px solid #aaa58a; border-radius: 2px; background: #fffaf0; padding: 5px 8px; min-height: 30px;
+}
+.post-office :is(input, select, textarea):focus-visible { outline: 2px solid #765027; outline-offset: 1px; }
+.post-office button:hover { background: #ede8d4; }
+.post-office button:disabled { opacity: .55; cursor: default; }
+.post-office button.post-primary { background: #546c45; color: #fffaf0; border-color: #546c45; font-weight: 700; }
+.post-office button.post-primary:hover { background: #455c38; }
+.post-toolbar, .post-actions, .post-input-row { display: flex; gap: 6px; align-items: center; }
+.post-toolbar, .post-actions { flex-wrap: wrap; }
+.post-toolbar .post-primary::before {
+  content: ''; display: inline-block; vertical-align: -2px; width: 14px; height: 12px; margin-right: 5px;
+  background: center / contain no-repeat url('./assets/props/parcels-day.png'); image-rendering: pixelated;
+}
+.post-input-row input { flex: 1; min-width: 0; }
+.post-input-row button { flex: 0 0 auto; }
+.post-hint, .post-host, .post-when, .post-form label span { font-size: 12px; color: #555f4e; }
+.post-hint, .post-feedback { margin: 8px 0; }
+.post-toolbar .post-hint { margin: 0; }
+.post-tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 12px; border-bottom: 2px solid #aca889; }
+.post-tabs button { border: 0; border-radius: 0; padding: 5px 2px; background: transparent; }
+.post-tabs button[aria-pressed='true'] { background: #e2e6cf; box-shadow: inset 0 -2px #637752; font-weight: 700; }
+.post-tabs span { color: #536645; font-size: 12px; font-variant-numeric: tabular-nums; }
+.post-form fieldset { margin: 12px 0 5px; padding: 8px; min-width: 0; border: 1px solid #b8ad8d; display: grid; gap: 5px; }
+.post-form legend { font-weight: 700; padding: 0 4px; }
+.post-form textarea, .post-form input { font: inherit; color: inherit; user-select: text; }
+.post-form select, .post-form input, .post-form textarea { width: 100%; }
+.post-form textarea { resize: vertical; }
+.post-form .post-actions { margin-top: 4px; }
+.post-list { padding: 0; margin: 5px 0 0; list-style: none; }
+.post-list li { border-bottom: 1px solid #b8ad8d; margin: 0; padding: 10px 1px; }
+.post-list h2 { margin: 0; font-size: 16px; line-height: 1.4; }
+.post-host, .post-when { margin: 3px 0; }
+.post-list .post-actions { margin-top: 7px; }
+.post-note { margin: 6px 0; white-space: pre-wrap; }
+.post-empty { padding: 11px 2px; color: #555f4e; }
+.post-notices { padding: 6px 8px; margin: 8px 0; background: #eee7d1; border-left: 2px solid #a18758; }
+.post-notices p { margin: 0 0 5px; }
+.post-notices button { margin: 2px 4px; }
+.post-office .is-error, .post-office .post-delete { color: #874533; }

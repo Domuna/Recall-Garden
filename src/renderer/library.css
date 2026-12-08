@@ -1,0 +1,28 @@
+.archive-tabs, .system-tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid #b8ad8d; padding-bottom: 6px; }
+.archive-tabs button, .system-tabs button { padding-inline: 7px; }
+.archive-tabs button[aria-pressed='true'], .system-tabs button[aria-pressed='true'] { background: #e2e6cf; border-color: #839271; font-weight: 700; }
+.archive-tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.archive-tabs button { padding-inline: 3px; font-size: 13px; }
+.archive-filter { display: flex; gap: 8px; margin-top: 8px; align-items: end; }
+.archive-filter label { display: grid; gap: 3px; min-width: 0; }
+.archive-filter input { width: 100%; }
+.archive-kind { font-size: 12px; margin: 0 0 4px; color: #68674d; }
+.archive-detail .knowledge-text { overflow-wrap: anywhere; }
+.archive-detail h2, .archive-footprints h2 { font-size: 16px; }
+.archive-review { display: grid; grid-template-columns: max-content 1fr; column-gap: 14px; row-gap: 8px; }
+.archive-review dd { margin: 0; }
+.archive-totals { display: grid; grid-template-columns: repeat(2,1fr); gap: 8px 14px; border-bottom: 1px solid #b8ad8d; padding-bottom: 10px; }
+.archive-totals div, .archive-ratings div { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.archive-totals dd { font-size: 20px; color: #475c39; font-weight: 700; }
+.archive-totals dd, .archive-ratings dd { margin: 0; font-variant-numeric: tabular-nums; }
+.archive-trend { list-style: none; display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; margin: 8px 0 14px; padding: 0; }
+.archive-trend li { display: grid; justify-items: center; gap: 3px; font-size: 12px; }
+.archive-bar-track { height: 74px; width: min(100%, 23px); display: flex; align-items: end; background: #e8e3d0; border-bottom: 1px solid #b8ad8d; }
+.archive-bar { width: 100%; background: #6f8558; }
+.archive-ratings { display: grid; gap: 5px; }
+.system-group { margin-top: 12px; padding-top: 7px; }
+.system-group h2 { font-size: 18px; }
+.system-group > button { justify-self: start; }
+.system-group input[type='number'] { width: 5em; }
+.system-settings .settings-help { margin: 5px 0; }
+.system-settings .knowledge-notice { overflow-wrap: anywhere; }

@@ -1,0 +1,7 @@
+/// <reference types="vite/client" />
+
+import type { DesktopBridge } from '../shared/ipc-contract';
+
+declare global {
+  interface Window { recallGarden: DesktopBridge }
+}
